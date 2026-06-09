@@ -1,0 +1,219 @@
+/* Matcha Cafe static styles */
+:root {
+    color-scheme: light;
+    font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #f6f5e9;
+    color: #2e3b1e;
+    line-height: 1.65;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    width: min(100%, 1100px);
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.site-header {
+    border-bottom: 1px solid #aeb38b;
+    background: #d7e5b4;
+}
+
+.site-header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 0;
+}
+
+.site-logo {
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.site-nav a {
+    font-size: 0.95rem;
+    color: #2f451e;
+    transition: color 0.2s ease;
+}
+
+.site-nav a:hover {
+    color: #1c2a0f;
+}
+
+.btn-login {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #7d8e52;
+    background: #edf1c5;
+    border-radius: 9999px;
+    padding: 0.75rem 1rem;
+    font-weight: 700;
+}
+
+.btn-login:hover {
+    background: #d3dd9d;
+}
+
+.site-main {
+    padding: 2.5rem 0 3rem;
+}
+
+.section-panel,
+.form-card {
+    border-radius: 2rem;
+    background: #eef2d4;
+    box-shadow: 0 18px 40px rgba(138, 148, 99, 0.15);
+    padding: 2rem;
+}
+
+.section-title {
+    margin: 0 0 1rem;
+    font-size: clamp(2rem, 2.5vw, 2.75rem);
+    font-weight: 700;
+    color: #233418;
+}
+
+.section-text {
+    max-width: 48rem;
+    color: #475537;
+}
+
+.tag {
+    display: inline-block;
+    background: #7d8e52;
+    color: #f4f5e5;
+    padding: 0.45rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.grid-3 {
+    display: grid;
+    gap: 1.5rem;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    margin-top: 2rem;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 1.75rem;
+    padding: 1.5rem;
+    box-shadow: 0 15px 30px rgba(182, 192, 155, 0.3);
+}
+
+.card h2 {
+    margin: 0 0 1rem;
+    font-size: 1.15rem;
+    color: #344724;
+}
+
+.card p,
+.form-card p,
+.section-panel p {
+    color: #5b6b3b;
+    line-height: 1.75;
+    font-size: 0.95rem;
+}
+
+.section-box {
+    display: grid;
+    gap: 1.5rem;
+    margin-top: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.footer {
+    border-top: 1px solid #aeb38b;
+    background: #f2f4dd;
+    color: #41522f;
+}
+
+.footer .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 1.5rem 0;
+    flex-wrap: wrap;
+}
+
+.footer a {
+    color: #4f6a33;
+}
+
+.footer a:hover {
+    color: #2f451e;
+}
+
+label {
+    display: block;
+    margin-bottom: 1rem;
+    color: #344724;
+    font-weight: 600;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    border: 1px solid #cbd5a6;
+    border-radius: 1.5rem;
+    padding: 0.95rem 1rem;
+    font-size: 0.95rem;
+    color: #2f451e;
+    background: #ffffff;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+    outline: none;
+    border-color: #7d8e52;
+}
+
+.btn-primary {
+    display: inline-flex;
+    width: 100%;
+    justify-content: center;
+    border-radius: 9999px;
+    background: #7d8e52;
+    color: #ffffff;
+    border: none;
+    padding: 0.95rem 1rem;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background: #6f7d47;
+}
